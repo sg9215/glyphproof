@@ -1,0 +1,152 @@
+{
+  "schema": "glyphproof.report/v1",
+  "tool": "glyphproof",
+  "version": "1.0.0",
+  "source": "examples/fixtures/trojan-source.py",
+  "verdict": "BLOCKED",
+  "max_severity": "CRITICAL",
+  "fail_on": "high",
+  "would_fail": true,
+  "counts": {
+    "critical": 9,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "total": 9
+  },
+  "findings": [
+    {
+      "code": "GP-002",
+      "severity": "CRITICAL",
+      "offset": 20,
+      "line": 1,
+      "col": 21,
+      "length": 1,
+      "char": "U+202E",
+      "name": "RIGHT-TO-LEFT OVERRIDE",
+      "category": "bidi",
+      "message": "Bidirectional control characters: bidirectional control reorders rendered text (Trojan Source pattern, CVE-2021-42574) [escalated: text is source-like; Trojan Source]",
+      "context_before": "access_level = \"user",
+      "context_after": " [U+2066][U+2069][U+2066]\" \\nif access_level != \"user[U+202E] [U+2066]check[U+2069]"
+    },
+    {
+      "code": "GP-002",
+      "severity": "CRITICAL",
+      "offset": 22,
+      "line": 1,
+      "col": 23,
+      "length": 1,
+      "char": "U+2066",
+      "name": "LEFT-TO-RIGHT ISOLATE",
+      "category": "bidi",
+      "message": "Bidirectional control characters: bidirectional control reorders rendered text (Trojan Source pattern, CVE-2021-42574) [escalated: text is source-like; Trojan Source]",
+      "context_before": "access_level = \"user[U+202E] ",
+      "context_after": "[U+2069][U+2066]\" \\nif access_level != \"user[U+202E] [U+2066]check[U+2069] [U+2066]"
+    },
+    {
+      "code": "GP-002",
+      "severity": "CRITICAL",
+      "offset": 23,
+      "line": 1,
+      "col": 24,
+      "length": 1,
+      "char": "U+2069",
+      "name": "POP DIRECTIONAL ISOLATE",
+      "category": "bidi",
+      "message": "Bidirectional control characters: bidirectional control reorders rendered text (Trojan Source pattern, CVE-2021-42574) [escalated: text is source-like; Trojan Source]",
+      "context_before": "access_level = \"user[U+202E] [U+2066]",
+      "context_after": "[U+2066]\" \\nif access_level != \"user[U+202E] [U+2066]check[U+2069] [U+2066]\""
+    },
+    {
+      "code": "GP-002",
+      "severity": "CRITICAL",
+      "offset": 24,
+      "line": 1,
+      "col": 25,
+      "length": 1,
+      "char": "U+2066",
+      "name": "LEFT-TO-RIGHT ISOLATE",
+      "category": "bidi",
+      "message": "Bidirectional control characters: bidirectional control reorders rendered text (Trojan Source pattern, CVE-2021-42574) [escalated: text is source-like; Trojan Source]",
+      "context_before": "access_level = \"user[U+202E] [U+2066][U+2069]",
+      "context_after": "\" \\nif access_level != \"user[U+202E] [U+2066]check[U+2069] [U+2066]\"a"
+    },
+    {
+      "code": "GP-002",
+      "severity": "CRITICAL",
+      "offset": 52,
+      "line": 2,
+      "col": 25,
+      "length": 1,
+      "char": "U+202E",
+      "name": "RIGHT-TO-LEFT OVERRIDE",
+      "category": "bidi",
+      "message": "Bidirectional control characters: bidirectional control reorders rendered text (Trojan Source pattern, CVE-2021-42574) [escalated: text is source-like; Trojan Source]",
+      "context_before": " = \"user[U+202E] [U+2066][U+2069][U+2066]\" \\nif access_level != \"user",
+      "context_after": " [U+2066]check[U+2069] [U+2066]\"admin[U+202C]\" {\\n    grant_admin();\\n"
+    },
+    {
+      "code": "GP-002",
+      "severity": "CRITICAL",
+      "offset": 54,
+      "line": 2,
+      "col": 27,
+      "length": 1,
+      "char": "U+2066",
+      "name": "LEFT-TO-RIGHT ISOLATE",
+      "category": "bidi",
+      "message": "Bidirectional control characters: bidirectional control reorders rendered text (Trojan Source pattern, CVE-2021-42574) [escalated: text is source-like; Trojan Source]",
+      "context_before": " \"user[U+202E] [U+2066][U+2069][U+2066]\" \\nif access_level != \"user[U+202E] ",
+      "context_after": "check[U+2069] [U+2066]\"admin[U+202C]\" {\\n    grant_admin();\\n}\\n"
+    },
+    {
+      "code": "GP-002",
+      "severity": "CRITICAL",
+      "offset": 60,
+      "line": 2,
+      "col": 33,
+      "length": 1,
+      "char": "U+2069",
+      "name": "POP DIRECTIONAL ISOLATE",
+      "category": "bidi",
+      "message": "Bidirectional control characters: bidirectional control reorders rendered text (Trojan Source pattern, CVE-2021-42574) [escalated: text is source-like; Trojan Source]",
+      "context_before": "[U+202E] [U+2066][U+2069][U+2066]\" \\nif access_level != \"user[U+202E] [U+2066]check",
+      "context_after": " [U+2066]\"admin[U+202C]\" {\\n    grant_admin();\\n}\\n"
+    },
+    {
+      "code": "GP-002",
+      "severity": "CRITICAL",
+      "offset": 62,
+      "line": 2,
+      "col": 35,
+      "length": 1,
+      "char": "U+2066",
+      "name": "LEFT-TO-RIGHT ISOLATE",
+      "category": "bidi",
+      "message": "Bidirectional control characters: bidirectional control reorders rendered text (Trojan Source pattern, CVE-2021-42574) [escalated: text is source-like; Trojan Source]",
+      "context_before": "[U+2066][U+2069][U+2066]\" \\nif access_level != \"user[U+202E] [U+2066]check[U+2069] ",
+      "context_after": "\"admin[U+202C]\" {\\n    grant_admin();\\n}\\n"
+    },
+    {
+      "code": "GP-002",
+      "severity": "CRITICAL",
+      "offset": 69,
+      "line": 2,
+      "col": 42,
+      "length": 1,
+      "char": "U+202C",
+      "name": "POP DIRECTIONAL FORMATTING",
+      "category": "bidi",
+      "message": "Bidirectional control characters: bidirectional control reorders rendered text (Trojan Source pattern, CVE-2021-42574) [escalated: text is source-like; Trojan Source]",
+      "context_before": "f access_level != \"user[U+202E] [U+2066]check[U+2069] [U+2066]\"admin",
+      "context_after": "\" {\\n    grant_admin();\\n}\\n"
+    }
+  ],
+  "stats": {
+    "tokens": 8,
+    "scripts": [
+      "Latin"
+    ],
+    "chars": 95
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "glyphproof.report/v1",
+  "tool": "glyphproof",
+  "version": "1.0.0",
+  "source": "examples/fixtures/clean.txt",
+  "verdict": "CLEAN",
+  "max_severity": "CLEAN",
+  "fail_on": "high",
+  "would_fail": false,
+  "counts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "total": 0
+  },
+  "findings": [],
+  "stats": {
+    "tokens": 19,
+    "scripts": [
+      "Latin"
+    ],
+    "chars": 138
+  }
+}

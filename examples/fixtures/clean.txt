@@ -1,0 +1,5 @@
+Team meeting notes.
+
+The payment service (payments-api v2) is healthy.
+Contact: support@example.com
+Suggest a time for the weekly review.
